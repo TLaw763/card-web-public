@@ -1,0 +1,10 @@
+{
+  "key": "GET /v1/cards/8ef327fe-5507-41e8-bb7d-65520f4b2d34/genesys",
+  "status": 404,
+  "headers": {
+    "cache-control": "public, max-age=300",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "body": "{\"type\":\"https://api.enigmic.invalid/problems/not_found\",\"title\":\"Genesys points not found\",\"status\":404,\"code\":\"not_found\",\"detail\":\"No Genesys format-list release matches the requested query.\",\"requestId\":\"daaddecc-6496-4aef-8cdd-be37506b85f0\"}",
+  "handMade": "hit-by is not live on card-api yet; replace with pnpm e2e:record after the E4 deploy"
+}

@@ -1,0 +1,10 @@
+{
+  "key": "GET /v1/cards/8ef327fe-5507-41e8-bb7d-65520f4b2d34",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=300",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "body": "{\"data\":{\"id\":\"8ef327fe-5507-41e8-bb7d-65520f4b2d34\",\"name\":\"Dark Time Wizard\",\"passcode\":null,\"konamiId\":\"23374\",\"locale\":\"en\",\"status\":\"verified\",\"cardType\":\"spell\",\"rulesText\":\"Activate 1 of these effects (but you can only use each effect of \\\"Dark Time Wizard\\\" once per turn);<br>\\u25cfAdd 1 card that mentions \\\"Dark Time Wizard\\\" from your Deck to your hand, except \\\"Dark Time Wizard\\\", also during the End Phase of this turn, add 1 \\\"Dark Time Wizard\\\" from your GY to your hand.<br>\\u25cfToss a coin and call it. If you call it right, destroy as many monsters your opponent controls as possible, and if you do, inflict damage to your opponent equal to half the combined original ATK of those destroyed monsters. If you call it wrong, destroy all monsters you control.\",\"pendulumText\":null,\"pendulumScale\":null,\"attribute\":null,\"race\":null,\"spellTrapSubtype\":\"Quick Play Spell\",\"level\":null,\"rank\":null,\"linkRating\":null,\"atk\":null,\"def\":null,\"banListStatus\":null,\"archetypeIds\":[],\"thumbnailUrl\":\"https://api-dev.enigmic.co.za/v1/assets/94df6f55a56968cd612a3520ff30bfe1c87cd031078694fd9c29a10e4b755ff1\",\"updatedAt\":\"2026-10-11T02:38:34.403Z\",\"source\":{\"authority\":\"konami\",\"verifiedAt\":\"2026-10-11T12:51:57.464Z\",\"freshness\":\"current\"}},\"meta\":{\"dataVersion\":\"source-all-8715-cards-2026-10-11-830d4f40893f:830d4f40893f6a8af717b84647e7cee55c69433be97001235867434c363c5240\",\"requestId\":\"00000000-0000-4000-8000-0000000000e4\"}}",
+  "handMade": "hit-by is not live on card-api yet; replace with pnpm e2e:record after the E4 deploy"
+}
