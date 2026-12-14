@@ -1,0 +1,10 @@
+{
+  "key": "GET /v1/sets/DEMO-EN",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=300",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "body": "{\"data\": {\"id\": \"DEMO-EN\", \"name\": \"DEMO SET (search fallback)\", \"codes\": [\"DEMO-EN\"], \"cardCount\": 2, \"printingCount\": 2, \"releaseDate\": \"2026-08-31\", \"category\": \"booster_packs\", \"status\": \"released\", \"updatedAt\": \"2026-12-11T00:00:00.000Z\"}, \"meta\": {\"dataVersion\": \"stub-b1\", \"requestId\": \"00000000-0000-4000-8000-0000000000b1\"}}",
+  "handMade": "hand-made: set pages; the gallery (B1) is not live on card-api yet, and live set ids are their codes"
+}

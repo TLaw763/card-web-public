@@ -1,0 +1,10 @@
+{
+  "key": "GET /v1/cards/8ef327fe-5507-41e8-bb7d-65520f4b2d34/legality/history?format=tcg_advanced",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=300",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "body": "{\"data\": {\"cardId\": \"8ef327fe-5507-41e8-bb7d-65520f4b2d34\", \"format\": \"tcg_advanced\", \"region\": \"north_america\", \"periods\": [{\"effectiveFrom\": \"2014-01-01\", \"effectiveUntil\": \"2015-07-01\", \"source\": \"official\", \"releases\": [{\"releaseId\": \"f0000000-0000-4000-8000-000000000001\", \"effectiveFrom\": \"2014-01-01\", \"source\": \"official\"}], \"status\": \"limited\", \"maxCopies\": 1}, {\"effectiveFrom\": \"2015-07-01\", \"effectiveUntil\": \"2025-04-07\", \"source\": \"official\", \"releases\": [{\"releaseId\": \"f0000000-0000-4000-8000-000000000001\", \"effectiveFrom\": \"2015-07-01\", \"source\": \"official\"}], \"status\": \"forbidden\", \"maxCopies\": 0}, {\"effectiveFrom\": \"2025-04-07\", \"effectiveUntil\": null, \"source\": \"official\", \"releases\": [{\"releaseId\": \"f0000000-0000-4000-8000-000000000001\", \"effectiveFrom\": \"2025-04-07\", \"source\": \"official\"}], \"status\": \"semi_limited\", \"maxCopies\": 2}]}, \"meta\": {\"dataVersion\": \"stub-a1-a2\", \"requestId\": \"00000000-0000-4000-8000-0000000000a1\"}}",
+  "handMade": "hand-made: references (A2) and legality history (A1) are not live on card-api yet; replace with pnpm e2e:record after the deploy"
+}
