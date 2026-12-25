@@ -1,0 +1,10 @@
+{
+  "key": "GET /v1/cards/8ef327fe-5507-41e8-bb7d-65520f4b2d34/references",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=300",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "body": "{\"data\": {\"cardId\": \"8ef327fe-5507-41e8-bb7d-65520f4b2d34\", \"mentions\": [{\"id\": \"6dc69440-2aa5-4fac-ae38-3a7162ce54fc\", \"name\": \"Dark Magician\"}], \"supports\": [{\"id\": \"a3000000-0000-4000-8000-000000000001\", \"name\": \"Dark Magician\"}], \"treatedAs\": [{\"kind\": \"card\", \"target\": {\"id\": \"6dc69440-2aa5-4fac-ae38-3a7162ce54fc\", \"name\": \"Dark Magician\"}, \"scope\": \"locations\", \"locations\": [\"field\", \"gy\"], \"use\": null}, {\"kind\": \"archetype\", \"target\": {\"id\": \"a3000000-0000-4000-8000-000000000002\", \"name\": \"Time Wizard\"}, \"scope\": \"always\", \"locations\": [], \"use\": null}], \"mentionedBy\": [{\"id\": \"ac500302-091b-4256-bf2e-3f1387ed4cd0\", \"name\": \"Troposphere\"}], \"mentionedByCount\": 4, \"treatedAsBy\": [{\"card\": {\"id\": \"6dc69440-2aa5-4fac-ae38-3a7162ce54fc\", \"name\": \"Dark Magician\"}, \"scope\": \"use\", \"locations\": [], \"use\": {\"kind\": \"fusion_material\", \"archetype\": {\"id\": \"a3000000-0000-4000-8000-000000000001\", \"name\": \"Dark Magician\"}}}]}, \"meta\": {\"dataVersion\": \"stub-a1-a2\", \"requestId\": \"00000000-0000-4000-8000-0000000000a1\"}}",
+  "handMade": "hand-made: references (A2) and legality history (A1) are not live on card-api yet; replace with pnpm e2e:record after the deploy"
+}

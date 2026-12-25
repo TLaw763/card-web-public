@@ -1,0 +1,361 @@
+/* Card Web bindings for Original v1. Keep the shared tokens in vendor intact. */
+:root[data-enigmic-theme="v1"] {
+  scroll-padding-top: calc(var(--eg-header) + 1rem);
+  --card-input-bg: var(--card);
+
+  & body {
+    --eg-font: var(--font-geist-sans), Arial, sans-serif;
+    --eg-mono: var(--font-geist-mono), monospace;
+    --card-font-family: var(--eg-font);
+    font-family: var(--eg-font);
+  }
+
+  & header:has(nav[aria-label="Primary"]) {
+    z-index: 55;
+    /* On a phone the theme control is in the menu, and the name always shows. */
+    @media (width < 48rem) {
+      & > div > fieldset {
+        display: none;
+      }
+    }
+    & > div > a span {
+      display: inline-block;
+    }
+    /* Touch-sized controls, larger than the shared header's. */
+    & button {
+      min-height: var(--eg-touch);
+    }
+    & fieldset label span:not(.sr-only) {
+      width: 2.375rem;
+      height: 2.375rem;
+    }
+  }
+
+  &
+    :is(
+      .enigmic-browse-ribbon,
+      .enigmic-filter-dropdown-panel,
+      .enigmic-card-search-suggestions
+    ) {
+    background: var(--eg-glass);
+    backdrop-filter: blur(var(--eg-blur)) saturate(150%);
+    @media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+      backdrop-filter: none;
+      background: var(--card);
+    }
+  }
+
+  & :is(.enigmic-filter-dropdown-panel, .enigmic-card-search-suggestions) {
+    box-shadow: var(--eg-shadow-floating), var(--eg-highlight);
+    border-radius: var(--eg-radius-panel);
+    transform-origin: top;
+    animation: eg-menu var(--eg-open) var(--eg-ease-open);
+  }
+  &
+    :is(
+      .enigmic-card-search-suggestion.is-active,
+      .enigmic-filter-dropdown.is-active summary,
+      .enigmic-filter-single-option.is-selected,
+      .enigmic-filter-mode-option.is-selected
+    ) {
+    background: var(--accent);
+    color: var(--foreground);
+  }
+
+  & .enigmic-browse-ribbon {
+    --enigmic-sticky-offset: var(--eg-header);
+    border-radius: var(--eg-radius-panel);
+    box-shadow: var(--eg-shadow-surface);
+  }
+  & .enigmic-browse-search {
+    margin: 0;
+  }
+  & .enigmic-sort-control-direction {
+    width: var(--eg-touch);
+  }
+  & .enigmic-sort-control-select {
+    min-height: 2.5rem;
+  }
+  & .enigmic-browse-ribbon-trailing {
+    flex-wrap: wrap;
+  }
+  & .enigmic-filter-bar--primary {
+    flex-wrap: wrap;
+  }
+  @media (width < 64rem) {
+    & .enigmic-browse-ribbon-row--primary {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    & .enigmic-filter-bar--primary {
+      flex: 1 1 22rem;
+    }
+    & .enigmic-filter-dropdown {
+      min-width: 0;
+      flex: 1 1 7rem;
+      max-width: none;
+    }
+    & .enigmic-filter-dropdown-label {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+  @media (width < 48rem) {
+    & .enigmic-filter-bar {
+      position: relative;
+      align-items: start;
+    }
+    & .enigmic-filter-dropdown {
+      position: static;
+    }
+    & .enigmic-filter-dropdown-panel {
+      inset-inline: 0;
+      width: 100%;
+      min-width: 0;
+      max-height: min(16rem, 40dvh);
+    }
+    & .enigmic-browse-ribbon {
+      padding: 0.75rem;
+    }
+  }
+  @media (height < 38rem) {
+    & .enigmic-browse-ribbon {
+      position: relative;
+      top: auto;
+    }
+  }
+  & .enigmic-card-panel:has(> .enigmic-browse-ribbon) {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding-top: 0;
+  }
+  &
+    :is(
+      .enigmic-card-input,
+      .enigmic-filter-dropdown-trigger,
+      .enigmic-sort-control-field,
+      .enigmic-sort-control-direction,
+      main input[type="search"],
+      main select:not(.enigmic-sort-control-select)
+    ) {
+    border-color: var(--input);
+    background-color: var(--card);
+    border-radius: var(--radius);
+    min-width: 0;
+    min-height: var(--eg-touch);
+  }
+  & .enigmic-card-button {
+    min-height: var(--eg-touch);
+    border-radius: var(--radius);
+  }
+  & .enigmic-card-input:focus {
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--primary) 16%, transparent);
+  }
+  & :is(a, button, summary, input, select, textarea):focus-visible {
+    outline: var(--eg-focus-width) solid var(--ring);
+    outline-offset: var(--eg-focus-offset);
+  }
+
+  & main h1 {
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.15;
+  }
+  & :is(#newest-cards, #newest-sets) {
+    font-size: clamp(1.375rem, 2vw, 1.5rem);
+    font-weight: 650;
+    & + a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+  }
+  & .catalog-hero {
+    position: relative;
+    isolation: isolate;
+    max-width: none;
+    padding: clamp(1.25rem, 4vw, 4rem);
+    background: var(--eg-hero);
+    border-radius: var(--eg-radius-panel);
+    text-align: left;
+    & h1 {
+      font-size: clamp(2rem, 5vw, 4rem);
+      letter-spacing: -0.055em;
+    }
+    & p {
+      color: var(--foreground);
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    & > :not(.card-fan) {
+      max-width: 40rem;
+    }
+    & .enigmic-card-search-form {
+      margin: 0;
+    }
+    & .enigmic-card-input {
+      font-size: 1rem;
+      height: 3rem;
+    }
+    & .enigmic-card-button {
+      padding-inline: clamp(0.8rem, 2vw, 1.75rem);
+      height: 3rem;
+      font-weight: 600;
+    }
+    & .enigmic-card-button:enabled {
+      box-shadow: var(--eg-shadow-raised);
+    }
+  }
+
+  /* Decorative card backs stay clear of the search field and its suggestions. */
+  & .card-fan {
+    display: none;
+  }
+  @media (min-width: 56rem) {
+    & .catalog-hero {
+      padding-right: 39%;
+    }
+    & .card-fan {
+      display: block;
+      position: absolute;
+      right: 18%;
+      top: 49%;
+      height: 64%;
+      aspect-ratio: 5 / 7;
+      translate: 50% -50%;
+      pointer-events: none;
+      & span {
+        position: absolute;
+        inset: 0;
+        border: 0.3rem solid var(--card);
+        border-radius: var(--eg-radius-panel);
+        background: var(--primary);
+        box-shadow: var(--eg-shadow-raised);
+        color: var(--primary-foreground);
+        transform-origin: center 110%;
+        rotate: 16deg;
+        &::before,
+        &::after {
+          content: "";
+          position: absolute;
+          inset: 6% 8%;
+          border: 1px solid currentColor;
+          border-radius: 0.35rem;
+        }
+        &::after {
+          inset: 0;
+          margin: auto;
+          width: 48%;
+          aspect-ratio: 1;
+          rotate: 45deg;
+          border: 0.2rem double currentColor;
+          background: repeating-radial-gradient(
+            circle,
+            transparent 0 4px,
+            currentColor 5px 6px
+          );
+        }
+        &:first-child {
+          rotate: -25deg;
+        }
+        &:nth-child(2) {
+          rotate: -5deg;
+          background: var(--foreground);
+          color: var(--background);
+        }
+      }
+    }
+  }
+  & .set-date {
+    font: 600 0.8125rem var(--eg-mono);
+    color: var(--primary);
+    margin-bottom: 0.75rem;
+    overflow-wrap: anywhere;
+  }
+  & :is(.set-tile, .enigmic-card-tile, main li > a.bg-card, .enigmic-card-panel) {
+    border-radius: var(--eg-radius-panel);
+    box-shadow: var(--eg-shadow-surface);
+  }
+  & :is(a.set-tile, .enigmic-card-tile-link, main li > a.bg-card) {
+    transition:
+      transform var(--eg-hover) var(--eg-ease),
+      box-shadow var(--eg-hover) var(--eg-ease);
+    @media (hover: hover) {
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--eg-shadow-raised);
+        border-color: var(--primary);
+      }
+    }
+  }
+  & button:enabled {
+    transition: scale var(--eg-press) var(--eg-ease);
+    &:active {
+      scale: 0.97;
+    }
+  }
+  & .enigmic-card-printings-table-wrap {
+    background: var(--card);
+    border-radius: var(--eg-radius-panel);
+    box-shadow: var(--eg-shadow-surface);
+    font-variant-numeric: tabular-nums;
+  }
+  & .enigmic-card-printing-link {
+    color: var(--primary);
+    text-underline-offset: 0.2em;
+  }
+  /* Set rows have a row header and three values. Printing rows use a different layout. */
+  @media (width < 48rem) {
+    & .enigmic-card-printings-table tbody tr:has(.enigmic-set-row-meta) {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 1rem;
+      gap: 0.5rem 1rem;
+      & th[scope="row"] {
+        width: 100%;
+        padding: 0;
+        border: 0;
+        overflow-wrap: anywhere;
+        font-size: 0.9375rem;
+      }
+      & td {
+        font-size: 0.8125rem;
+        color: var(--muted-foreground);
+      }
+      & td:nth-child(2)::before {
+        content: "Cards ";
+      }
+      & td:nth-child(3)::before {
+        content: "Printings ";
+      }
+    }
+  }
+  & footer {
+    background: var(--card);
+  }
+  & footer a {
+    color: var(--primary);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    & :is(.enigmic-card-tile, main li > a.bg-card, button:enabled, a.set-tile) {
+      transform: none;
+      scale: none;
+      transition: none;
+    }
+  }
+}
+@keyframes eg-menu {
+  from {
+    transform: scale(0.06);
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  82% {
+    transform: scale(1.012);
+  }
+  to {
+    transform: scale(1);
+  }
+}

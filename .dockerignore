@@ -1,0 +1,16 @@
+# Secrets and local state never go into an image (Next would also copy .env
+# files into the standalone output).
+.env*
+.claude
+.git
+.github
+.next
+.vercel
+.lighthouseci
+node_modules
+coverage
+e2e
+playwright-report
+test-results
+*.log
+*.tsbuildinfo

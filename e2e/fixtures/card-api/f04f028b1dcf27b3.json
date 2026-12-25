@@ -1,0 +1,10 @@
+{
+  "key": "GET /v1/archetypes/a3000000-0000-4000-8000-000000000003",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=300",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "body": "{\"data\": {\"id\": \"a3000000-0000-4000-8000-000000000003\", \"name\": \"Nekroz\", \"aliases\": [], \"cardCount\": 20, \"inNameCardCount\": 20, \"firstReleaseDate\": \"2015-02-06\", \"updatedAt\": \"2026-12-05T00:00:00.000Z\"}, \"meta\": {\"dataVersion\": \"stub-archetypes\", \"requestId\": \"00000000-0000-4000-8000-0000000000a3\"}}",
+  "handMade": "hand-made: card-web e2e for archetype pages (A3); recording needs the card-api key"
+}
