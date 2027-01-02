@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Tokens, Tailwind mapping, dark variant (data-color-mode, D-049) and base
+   styles: the shared Enigmic theme (@enigmic-co/ui, styling guide D-064). */
+@import "@enigmic-co/ui/styles/theme.css";
+@import "../vendor/enigmic-v1.css";
+@import "./original.css";
+
+.container {
+  margin: 0 auto;
+}
+
+/* Keep detail artwork below either header. */
+.enigmic-card-root {
+  --enigmic-detail-sticky-top: calc(var(--eg-header, 3.5rem) + 1.25rem);
+}
+
+/* NavigationProgress (components/CardToolkitShell.tsx). */
+@keyframes navigation-progress {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+
+html:has(.card-dialog[open]) {
+  overflow: hidden;
+}
+
+.enigmic-card-tile.browse-card {
+  height: 100%;
+  background: var(--card);
+  color: var(--card-foreground);
+  border-color: var(--border);
+}
+
+.browse-card .enigmic-card-tile-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  min-height: 2.25rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-dialog-enter[open] {
+    animation: card-dialog-open var(--eg-open, 340ms)
+      var(--eg-ease-open, cubic-bezier(0.2, 0.8, 0.25, 1));
+  }
+
+  .card-dialog-enter[open]::backdrop {
+    animation: card-backdrop-open var(--eg-open, 340ms) ease-out;
+  }
+}
+
+@keyframes card-dialog-open {
+  from {
+    transform: scale(0.06);
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  82% {
+    transform: scale(1.012);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes card-backdrop-open {
+  from {
+    opacity: 0;
+  }
+}

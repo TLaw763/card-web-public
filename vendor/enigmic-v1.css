@@ -1,0 +1,125 @@
+/* Original v1 · final design reference · 19 December 2026. Load after the existing theme. No component selectors or resets. */
+:root[data-enigmic-theme="v1"] {
+  color-scheme: light;
+  --background: #f2f2f2;
+  --foreground: #1e1e1e;
+  --card: #ffffff;
+  --popover: #ffffff;
+  --eg-bar: #ffffff;
+  --eg-dialog: #ffffff;
+  --muted: #e5e5ea;
+  --muted-foreground: #49454f;
+  --primary: #006d69;
+  --primary-foreground: #ffffff;
+  --accent: #def4f1;
+  --border: #e5e5ea;
+  --input: #77747e;
+  --eg-hero: #bde9e3;
+  --eg-disabled: #a9a8aa;
+  --success: #6200ee;
+  --warning: #865000;
+  --danger: #b00020;
+  --eg-shadow-surface: 0 2px 4px #20163714, 0 8px 22px #2016370c;
+  --eg-shadow-raised: 0 3px 6px #2016371f, 0 12px 26px #20163717;
+  --eg-shadow-floating: 0 8px 18px #120b2526, 0 28px 72px #120b2540;
+  --eg-highlight: inset 0 1px 1px #fff9, inset 0 -1px 2px #18133417;
+
+  --card-foreground: var(--foreground);
+  --popover-foreground: var(--foreground);
+  --secondary: var(--muted);
+  --secondary-foreground: var(--foreground);
+  --accent-foreground: var(--foreground);
+  --ring: var(--primary);
+  --sidebar: var(--card);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--accent-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+  --overlay: #17323140; /* Modal backdrop */
+  --eg-drawer-overlay: #004d4952; /* Mobile navigation */
+  --eg-glass: var(--card);
+  --eg-blur: 22px;
+  --eg-scrim-blur: 5px;
+  --eg-font: Geist, Arial, sans-serif;
+  --eg-mono: "Geist Mono", ui-monospace, monospace;
+  --eg-space-1: .25rem;
+  --eg-space-2: .5rem;
+  --eg-space-3: .75rem;
+  --eg-space-4: 1rem;
+  --eg-space-6: 1.5rem;
+  --eg-space-8: 2rem;
+  --radius: .625rem;
+  --eg-radius-panel: .875rem;
+  --eg-radius-pill: 999px;
+  --eg-header: 4.5rem;
+  --eg-control: 2.5rem;
+  --eg-touch: 2.75rem;
+  --eg-focus-width: 3px;
+  --eg-focus-offset: 3px;
+  --eg-indicator: 3px;
+  --eg-press: 150ms;
+  --eg-hover: 180ms;
+  --eg-close: 220ms;
+  --eg-view: 240ms;
+  --eg-reflow: 280ms;
+  --eg-expand: 300ms;
+  --eg-open: 340ms;
+  --eg-slide: 360ms;
+  --eg-ease: cubic-bezier(.2,.85,.24,1);
+  --eg-ease-slide: cubic-bezier(.24,.6,.3,1);
+  --eg-ease-open: cubic-bezier(.2,.8,.25,1);
+  --eg-ease-close: cubic-bezier(.55,0,.75,.3);
+}
+:root[data-enigmic-theme="v1"][data-color-mode="dark"] {
+  color-scheme: dark;
+  --background: #121212;
+  --foreground: #e0e0e0;
+  --card: #1e1e1e;
+  --popover: #2e2e2e;
+  --eg-bar: #272727;
+  --eg-dialog: #383838;
+  --muted: #383838;
+  --muted-foreground: #a0a0a0;
+  --primary: #69dad0;
+  --primary-foreground: #121212;
+  --accent: #173936;
+  --border: #383838;
+  --input: #9495a5;
+  --eg-hero: #184b47;
+  --eg-disabled: #6c6c6c;
+  --success: #bb86fc;
+  --warning: #f2bd75;
+  --danger: #cf6679;
+  --eg-shadow-surface: 0 3px 10px #0007;
+  --eg-shadow-raised: 0 7px 18px #0009;
+  --eg-shadow-floating: 0 22px 60px #000d;
+  --eg-highlight: inset 0 1px 1px #ffffff45, inset 0 -1px 2px #0005;
+}
+@media (max-width: 760px) {
+  :root[data-enigmic-theme="v1"] { --eg-header: 3.75rem; }
+}
+@supports (backdrop-filter: blur(1px)) and (background: color-mix(in srgb, white, transparent)) {
+  :root[data-enigmic-theme="v1"] { --eg-glass: color-mix(in srgb, var(--card) 82%, transparent); }
+}
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+  :root[data-enigmic-theme="v1"] {
+    --eg-glass: var(--card);
+    --eg-blur: 0px;
+    --eg-scrim-blur: 0px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[data-enigmic-theme="v1"] {
+    --eg-press: 0ms;
+    --eg-hover: 0ms;
+    --eg-close: 0ms;
+    --eg-view: 0ms;
+    --eg-reflow: 0ms;
+    --eg-expand: 0ms;
+    --eg-open: 0ms;
+    --eg-slide: 0ms;
+  }
+}

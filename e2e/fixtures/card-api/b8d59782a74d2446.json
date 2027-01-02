@@ -1,0 +1,10 @@
+{
+  "key": "GET /v1/cards/search?archetype=Nekroz&page%5Blimit%5D=100",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=300",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "body": "{\"data\": [], \"meta\": {\"dataVersion\": \"stub-archetypes\", \"requestId\": \"00000000-0000-4000-8000-0000000000a3\", \"page\": {\"limit\": 100, \"hasMore\": false, \"nextCursor\": null}}}",
+  "handMade": "hand-made: card-web e2e for archetype pages (A3); recording needs the card-api key"
+}

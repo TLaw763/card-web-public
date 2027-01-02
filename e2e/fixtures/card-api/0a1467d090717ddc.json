@@ -1,0 +1,11 @@
+{
+  "key": "GET /v1/archetypes?page%5Blimit%5D=100&q=cybe",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=60",
+    "content-type": "application/json; charset=utf-8",
+    "etag": "\"source-complete-2026-12-14-265de4fccffa:265de4fccffaecf31d0ab5d019b17c815ff3ad5525914393a4e018e193651a3b:Rn0aSUZe9n8hHurI0BfhUEg9RwU\"",
+    "x-data-version": "source-complete-2026-12-14-265de4fccffa:265de4fccffaecf31d0ab5d019b17c815ff3ad5525914393a4e018e193651a3b"
+  },
+  "body": "{\"data\":[{\"id\":\"09579ae9-3355-4bcb-846c-bb5b219477ea\",\"name\":\"Cyber\",\"aliases\":[],\"cardCount\":73,\"inNameCardCount\":67,\"firstReleaseDate\":\"2002-06-26\",\"supportCount\":8,\"updatedAt\":\"2026-12-14T12:04:53.673Z\"},{\"id\":\"06e06f4a-ad81-49be-940b-93f178b92048\",\"name\":\"Cyber Angel\",\"aliases\":[],\"cardCount\":13,\"inNameCardCount\":6,\"firstReleaseDate\":\"2016-08-19\",\"supportCount\":8,\"updatedAt\":\"2026-12-14T12:04:53.673Z\"},{\"id\":\"34cd7733-cb0b-4300-8e84-a40405113d76\",\"name\":\"Cyber Dragon\",\"aliases\":[],\"cardCount\":29,\"inNameCardCount\":13,\"firstReleaseDate\":\"2005-08-06\",\"supportCount\":9,\"updatedAt\":\"2026-12-14T12:04:53.673Z\"},{\"id\":\"649c9784-e7bb-414f-a185-981cdbf071fc\",\"name\":\"Cyberdark\",\"aliases\":[],\"cardCount\":15,\"inNameCardCount\":13,\"firstReleaseDate\":\"2006-11-15\",\"supportCount\":8,\"updatedAt\":\"2026-12-14T12:04:53.673Z\"}],\"meta\":{\"dataVersion\":\"source-complete-2026-12-14-265de4fccffa:265de4fccffaecf31d0ab5d019b17c815ff3ad5525914393a4e018e193651a3b\",\"requestId\":\"f9d52550-879d-4425-afae-ec9fbf1a1c26\",\"page\":{\"limit\":100,\"hasMore\":false,\"nextCursor\":null}}}"
+}

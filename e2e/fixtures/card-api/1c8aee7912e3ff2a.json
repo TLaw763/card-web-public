@@ -1,0 +1,11 @@
+{
+  "key": "GET /v1/archetypes?page%5Blimit%5D=100&q=cyber+dragon",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=60",
+    "content-type": "application/json; charset=utf-8",
+    "etag": "\"source-complete-2026-12-14-265de4fccffa:265de4fccffaecf31d0ab5d019b17c815ff3ad5525914393a4e018e193651a3b:k-bF6LfbNTfgVGqMzuNyDuitXOc\"",
+    "x-data-version": "source-complete-2026-12-14-265de4fccffa:265de4fccffaecf31d0ab5d019b17c815ff3ad5525914393a4e018e193651a3b"
+  },
+  "body": "{\"data\":[{\"id\":\"34cd7733-cb0b-4300-8e84-a40405113d76\",\"name\":\"Cyber Dragon\",\"aliases\":[],\"cardCount\":29,\"inNameCardCount\":13,\"firstReleaseDate\":\"2005-08-06\",\"supportCount\":9,\"updatedAt\":\"2026-12-14T12:04:53.673Z\"}],\"meta\":{\"dataVersion\":\"source-complete-2026-12-14-265de4fccffa:265de4fccffaecf31d0ab5d019b17c815ff3ad5525914393a4e018e193651a3b\",\"requestId\":\"d18afef5-e057-4bd5-b122-8d51f64b91ae\",\"page\":{\"limit\":100,\"hasMore\":false,\"nextCursor\":null}}}"
+}

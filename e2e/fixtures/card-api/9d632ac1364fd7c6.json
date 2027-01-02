@@ -1,0 +1,10 @@
+{
+  "key": "GET /v1/sets/JUMP-EN/cards?page%5Blimit%5D=100",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=300",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "body": "{\"data\": [{\"id\": \"b1000000-0000-4000-8000-000000000001\", \"cardId\": \"e90f58d5-f782-41a9-af5e-35d8bcb5672b\", \"artworkId\": null, \"setId\": \"JUMP-EN\", \"setCode\": \"JUMP-EN001\", \"collectorNumber\": \"001\", \"rarity\": {\"name\": \"Ultra Rare\", \"code\": \"UR\", \"normalized\": \"ultra_rare\"}, \"edition\": \"unlimited\", \"language\": \"en\", \"region\": \"north_america\", \"releaseDate\": \"2026-08-31\"}, {\"id\": \"b1000000-0000-4000-8000-000000000002\", \"cardId\": \"e90f58d5-f782-41a9-af5e-35d8bcb5672b\", \"artworkId\": null, \"setId\": \"JUMP-EN\", \"setCode\": \"JUMP-EN001\", \"collectorNumber\": \"001\", \"rarity\": {\"name\": \"Secret Rare\", \"code\": \"ScR\", \"normalized\": \"secret_rare\"}, \"edition\": \"unlimited\", \"language\": \"en\", \"region\": \"north_america\", \"releaseDate\": \"2026-08-31\"}, {\"id\": \"b1000000-0000-4000-8000-000000000003\", \"cardId\": \"d13b6fd5-0856-4377-819b-93ea4457d6cc\", \"artworkId\": null, \"setId\": \"JUMP-EN\", \"setCode\": \"JUMP-EN002\", \"collectorNumber\": \"002\", \"rarity\": {\"name\": \"Ultra Rare\", \"code\": \"UR\", \"normalized\": \"ultra_rare\"}, \"edition\": \"unlimited\", \"language\": \"en\", \"region\": \"north_america\", \"releaseDate\": \"2026-08-31\"}], \"meta\": {\"dataVersion\": \"stub-b1\", \"requestId\": \"00000000-0000-4000-8000-0000000000b1\", \"page\": {\"limit\": 100, \"hasMore\": false, \"nextCursor\": null}}}",
+  "handMade": "hand-made: set pages; the gallery (B1) is not live on card-api yet, and live set ids are their codes"
+}

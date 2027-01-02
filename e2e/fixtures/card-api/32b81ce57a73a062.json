@@ -1,0 +1,10 @@
+{
+  "key": "GET /v1/cards/search?archetype=Time+Wizard&page%5Blimit%5D=100",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=300",
+    "content-type": "application/json; charset=utf-8"
+  },
+  "body": "{\"data\": [{\"id\": \"8ef327fe-5507-41e8-bb7d-65520f4b2d34\", \"name\": \"Dark Time Wizard\", \"passcode\": null, \"konamiId\": \"23374\", \"locale\": \"en\", \"status\": \"verified\", \"cardType\": \"spell\", \"rulesText\": \"Activate 1 of these effects (but you can only use each effect of \\\"Dark Time Wizard\\\" once per turn);<br>\\u25cfAdd 1 card that mentions \\\"Dark Time Wizard\\\" from your Deck to your hand, except \\\"Dark Time Wizard\\\", also during the End Phase of this turn, add 1 \\\"Dark Time Wizard\\\" from your GY to your hand.<br>\\u25cfToss a coin and call it. If you call it right, destroy as many monsters your opponent controls as possible, and if you do, inflict damage to your opponent equal to half the combined original ATK of those destroyed monsters. If you call it wrong, destroy all monsters you control.\", \"pendulumText\": null, \"pendulumScale\": null, \"attribute\": null, \"race\": null, \"spellTrapSubtype\": \"Quick Play Spell\", \"level\": null, \"rank\": null, \"linkRating\": null, \"atk\": null, \"def\": null, \"banListStatus\": null, \"archetypeIds\": [\"a3000000-0000-4000-8000-000000000001\", \"a3000000-0000-4000-8000-000000000002\"], \"thumbnailUrl\": \"https://api-dev.enigmic.co.za/v1/assets/94df6f55a56968cd612a3520ff30bfe1c87cd031078694fd9c29a10e4b755ff1\", \"updatedAt\": \"2026-10-11T02:38:34.403Z\", \"source\": {\"authority\": \"konami\", \"verifiedAt\": \"2026-10-11T12:51:57.464Z\", \"freshness\": \"current\"}}], \"meta\": {\"dataVersion\": \"stub-archetypes\", \"requestId\": \"00000000-0000-4000-8000-0000000000a3\", \"page\": {\"limit\": 100, \"hasMore\": false, \"nextCursor\": null}}}",
+  "handMade": "hand-made: card-web e2e for archetype pages (A3); recording needs the card-api key"
+}

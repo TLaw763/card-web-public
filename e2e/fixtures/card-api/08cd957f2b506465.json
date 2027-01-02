@@ -1,0 +1,11 @@
+{
+  "key": "GET /v1/cards/search?archetype=Cyber+Dragon&page%5Blimit%5D=60&q=&race=DRAGON",
+  "status": 200,
+  "headers": {
+    "cache-control": "public, max-age=60",
+    "content-type": "application/json; charset=utf-8",
+    "etag": "\"source-complete-2026-12-14-265de4fccffa:265de4fccffaecf31d0ab5d019b17c815ff3ad5525914393a4e018e193651a3b:S6xqA4pmeVeJTBXK94Y1X41mnZU\"",
+    "x-data-version": "source-complete-2026-12-14-265de4fccffa:265de4fccffaecf31d0ab5d019b17c815ff3ad5525914393a4e018e193651a3b"
+  },
+  "body": "{\"data\":[],\"meta\":{\"dataVersion\":\"source-complete-2026-12-14-265de4fccffa:265de4fccffaecf31d0ab5d019b17c815ff3ad5525914393a4e018e193651a3b\",\"requestId\":\"1ff5d85d-9e55-483f-85c3-68c3d649c926\",\"page\":{\"limit\":60,\"hasMore\":false,\"nextCursor\":null}}}"
+}
